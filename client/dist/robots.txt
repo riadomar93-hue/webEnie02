@@ -1,0 +1,12 @@
+# www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Disallow administrative or temporary routes if any
+Disallow: /api/
+Disallow: /admin/
+Disallow: /chat
+
+# Sitemap
+Sitemap: https://www.enie.dz/sitemap.xml
